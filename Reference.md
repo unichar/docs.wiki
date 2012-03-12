@@ -1,8 +1,8 @@
 A list of the elements in the character creation process
 
-1. Base 
+##1. Base 
 * Realistic
 * Styled 
 * Cartoony
 
-2. Colorset 
+##2. Colorset 
