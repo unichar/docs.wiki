@@ -1,0 +1,1 @@
+A list of the elements in the character creation process
