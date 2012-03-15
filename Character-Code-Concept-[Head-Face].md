@@ -8,13 +8,13 @@ Each facial feature will have a slider value linked to them.
 
 **Hair**
 
-* Hair Style
+* Hair Style [0-9/A-Z]
 
 **Head/Eyes/Eyebrows/Nose/Ears/Mouth/Chin/Jaw/Cheeks**
 
-* Height
-* Depth
-* Width
+* Height [0-9/A-Z]
+* Depth [0-9/A-Z]
+* Width [0-9/A-Z]
 
 **Example Character Saved Code:**
 
