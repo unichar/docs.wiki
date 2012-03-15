@@ -20,4 +20,4 @@ Each facial feature will have a slider value linked to them.
 
 A13.5T2.7H2.8B9.R61.90T.83M.F07.31W.C8X
 
-The above code can then be entered at the start of a compatible game and will load the character facial settings.
+The above code can then be entered at the start of a compatible game and will load the character head/facial settings.
