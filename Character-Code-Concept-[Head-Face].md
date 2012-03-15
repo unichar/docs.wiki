@@ -1,4 +1,4 @@
-**Character Code Concept for Head Model**
+**Character Code Concept for character Head/Face**
 
 Similar to Mass Effect, we’ll have a set of 3 numbers and/or letters for each facial morph option. Each set can contain a combination of numbers 1-9 and/or letters of the alphabet A-Z.
 
